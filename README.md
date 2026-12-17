@@ -15,7 +15,7 @@
 ## 🧠 About Me
 
 - 💻 **.NET Full Stack Developer** — specializing in **ASP.NET Core Web API + Angular 19**
-- 🎯 2+ years of hands-on experience building real business applications  
+- 🎯 3+ years of hands-on experience building real business applications  
 - 🏢 Working remotely as a **Full Stack Developer @ JahezTeam Technology (KSA)**  
 - 🧩 Strong knowledge in **Clean Architecture**, **CQRS**, **MediatR**, and scalable API design  
 - 🔍 Passionate about performance optimization, domain-driven design, and clean code  
